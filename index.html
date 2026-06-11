@@ -1,12 +1,275 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>CD Ventures</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CD Ventures - Building modern food and beverage brands. Explore Purple Tea and our signature offerings.">
+  <meta name="theme-color" content="#2F5545">
+  
+  <title>CD Ventures - Food & Beverage Brands</title>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #ECE7E1;
+      color: #2F5545;
+      line-height: 1.6;
+    }
+
+    /* Header & Hero Section */
+    .hero {
+      padding: 80px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #ECE7E1 0%, #f5ede5 100%);
+    }
+
+    .logo {
+      width: 180px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 8vw, 60px);
+      margin: 20px 0 10px;
+      font-weight: 700;
+    }
+
+    .tagline {
+      font-size: 24px;
+      color: #555;
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+
+    .hero-subtitle {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 30px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      background-color: #FF8A65;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      cursor: pointer;
+      border: none;
+      font-size: 16px;
+    }
+
+    .btn:hover {
+      background-color: #FF6F45;
+      transform: translateY(-2px);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    /* Sections */
+    .section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .section h2 {
+      font-size: 36px;
+      margin-bottom: 30px;
+      text-align: center;
+      font-weight: 700;
+    }
+
+    /* Cards */
+    .card {
+      background-color: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      margin-top: 20px;
+      transition: box-shadow 0.3s ease, transform 0.3s ease;
+    }
+
+    .card:hover {
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      transform: translateY(-4px);
+    }
+
+    .card h3 {
+      font-size: 24px;
+      color: #2F5545;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .card p {
+      font-size: 15px;
+      color: #666;
+      line-height: 1.8;
+    }
+
+    /* Contact Section */
+    .contact-info {
+      text-align: center;
+    }
+
+    .contact-item {
+      margin: 15px 0;
+      font-size: 16px;
+    }
+
+    .contact-item .icon {
+      margin-right: 8px;
+      font-size: 20px;
+    }
+
+    .contact-item a {
+      color: #FF8A65;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .contact-item a:hover {
+      color: #FF6F45;
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 20px;
+      background-color: #2F5545;
+      color: white;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer p {
+      font-size: 14px;
+      margin: 0;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .hero {
+        padding: 60px 15px;
+      }
+
+      h1 {
+        font-size: 40px;
+      }
+
+      .tagline {
+        font-size: 20px;
+      }
+
+      .section {
+        padding: 40px 15px;
+      }
+
+      .section h2 {
+        font-size: 28px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero {
+        padding: 40px 10px;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+
+      .tagline {
+        font-size: 18px;
+      }
+
+      .btn {
+        padding: 12px 24px;
+        font-size: 14px;
+      }
+
+      .section {
+        padding: 30px 10px;
+      }
+
+      .section h2 {
+        font-size: 24px;
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      .card h3 {
+        font-size: 20px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-    <h1>Welcome to CD Ventures</h1>
-    <p>Purple Tea - Tea, Coffee & Snacks</p>
-    <p>Chennai, Tamil Nadu</p>
-    <p>Contact: 8608333004</p>
+  <!-- Hero Section -->
+  <section class="hero" role="banner">
+    <h1>CD Ventures</h1>
+    <p class="tagline">Building Brands</p>
+    <p class="hero-subtitle">Creating modern food & beverage experiences.</p>
+    <a class="btn" href="#purple-tea">Explore Purple Tea</a>
+  </section>
+
+  <!-- Our Brand Section -->
+  <main>
+    <section class="section" id="purple-tea">
+      <h2>Our Brand</h2>
+      <article class="card">
+        <h3>Purple Tea</h3>
+        <p>Signature Teas • Coffee • Waffles • Ice Cream • Momos • Fries</p>
+      </article>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <div class="contact-info">
+        <div class="contact-item">
+          <span class="icon">📍</span>
+          <address>
+            No.19, Station View Road,<br>
+            Kodambakkam,<br>
+            Chennai 600024, India
+          </address>
+        </div>
+        <div class="contact-item">
+          <span class="icon">📞</span>
+          <a href="tel:+917338808557">+91 733 880 8557</a>
+        </div>
+        <div class="contact-item">
+          <span class="icon">📧</span>
+          <a href="mailto:info@cdventures.in">info@cdventures.in</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 CD Ventures. All rights reserved.</p>
+  </footer>
 </body>
 </html>
